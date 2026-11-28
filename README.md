@@ -10,9 +10,9 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C427%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C431%20hrs%2043%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-387%20hrs%2057%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-389%20hrs%2026%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.58%20million%20lines%20of%20code-blue?style=flat)
 
@@ -55,46 +55,46 @@ Sunday                   211 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               8 hrs 36 mins       ██████████░░░░░░░░░░░░░░░   39.60 % 
-Go                       5 hrs 26 mins       ██████░░░░░░░░░░░░░░░░░░░   25.01 % 
-Other                    3 hrs 57 mins       █████░░░░░░░░░░░░░░░░░░░░   18.23 % 
-Markdown                 59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.60 % 
-JSON                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
+Go                       7 hrs 20 mins       ███████████░░░░░░░░░░░░░░   43.82 % 
+Other                    5 hrs 43 mins       █████████░░░░░░░░░░░░░░░░   34.18 % 
+Markdown                 1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
+go.mod                   43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
+TypeScript               33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
 
 🔥 Editors: 
-PyCharm                  13 hrs 1 min        ███████████████░░░░░░░░░░   59.93 % 
-GoLand                   8 hrs 41 mins       ██████████░░░░░░░░░░░░░░░   40.01 % 
-OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+GoLand                   11 hrs 51 mins      ██████████████████░░░░░░░   70.83 % 
+PyCharm                  4 hrs 52 mins       ███████░░░░░░░░░░░░░░░░░░   29.10 % 
+OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 🐱‍💻 Projects: 
-nelvo                    9 hrs 24 mins       ███████████░░░░░░░░░░░░░░   43.28 % 
-go-learning              9 hrs 11 mins       ███████████░░░░░░░░░░░░░░   42.33 % 
-minimind                 1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
-test                     51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
-bh-wo                    30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
+go-learning              12 hrs 18 mins      ██████████████████░░░░░░░   73.51 % 
+test                     1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.81 % 
+minimind                 1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.32 % 
+nelvo                    33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.32 % 
+Unknown Project          32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 9 mins (51.32%)
+⏱ AI Coding Time: 8 hrs 54 mins (53.25%)
 
-✍️ 1,951 lines written by AI, 1,362 lines written by hand (58.89% AI-written)
+✍️ 505 lines written by AI, 865 lines written by hand (36.86% AI-written)
 
-🔤 5,611,199 Input Tokens, 515,436 Output Tokens
+🔤 3,216,826 Input Tokens, 254,316 Output Tokens
 
-💵 $36.39 Estimated AI Cost This Week
+💵 $17.50 Estimated AI Cost This Week
 
-🧠 67 AI Sessions, 252 AI Prompts
+🧠 67 AI Sessions, 234 AI Prompts
 
-GPT                      1,838 lines         ██████████████████████░░░   89.44 % 
-GLM                      217 lines           ███░░░░░░░░░░░░░░░░░░░░░░   10.56 % 
+GPT                      291 lines           ██████████████░░░░░░░░░░░   57.28 % 
+GLM                      217 lines           ███████████░░░░░░░░░░░░░░   42.72 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 58.89% of written lines came from AI
-📄 Detailed Prompter — average 934 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 59.73% of changed lines were hand-edited
+⚖️ Balanced with AI — 36.86% of written lines came from AI
+📄 Detailed Prompter — average 939 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🔍 Hands-On Reviewer — 64.6% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -110,7 +110,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 01:35:30 UTC
+ Last Updated on 28/11/2026 23:54:39 UTC
 <!--END_SECTION:waka-->
 
 
