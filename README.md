@@ -10,9 +10,9 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C447%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C448%20hrs%2039%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-399%20hrs-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-399%20hrs%2054%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.82%20million%20lines%20of%20code-blue?style=flat)
 
@@ -55,45 +55,44 @@ Sunday                   194 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Go                       9 hrs 16 mins       ██████████████░░░░░░░░░░░   56.24 % 
-Markdown                 1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
-Other                    1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
-EJS                      1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
-YAML                     53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
+Go                       3 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   33.79 % 
+Other                    1 hr 53 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.23 % 
+Markdown                 1 hr 50 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
+EJS                      1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
+YAML                     55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.99 % 
 
 🔥 Editors: 
-GoLand                   10 hrs 55 mins      █████████████████░░░░░░░░   66.22 % 
-PyCharm                  5 hrs 34 mins       ████████░░░░░░░░░░░░░░░░░   33.78 % 
+GoLand                   6 hrs 5 mins        █████████████░░░░░░░░░░░░   52.17 % 
+PyCharm                  5 hrs 35 mins       ████████████░░░░░░░░░░░░░   47.83 % 
 
 🐱‍💻 Projects: 
-go-learning              9 hrs 58 mins       ███████████████░░░░░░░░░░   60.47 % 
-baymax-blog              4 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   25.65 % 
-stellar                  1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
-ls                       34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
-dh-qm                    9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
+go-learning              5 hrs 9 mins        ███████████░░░░░░░░░░░░░░   44.19 % 
+baymax-blog              4 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   37.04 % 
+stellar                  1 hr 16 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
+ls                       45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+Unknown Project          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 20 mins (50.57%)
+⏱ AI Coding Time: 7 hrs 23 mins (63.3%)
 
-✍️ 519 lines written by AI, 1,298 lines written by hand (28.56% AI-written)
+✍️ 588 lines written by AI, 852 lines written by hand (40.83% AI-written)
 
-🔤 4,487,296 Input Tokens, 491,750 Output Tokens
+🔤 2,526,669 Input Tokens, 305,099 Output Tokens
 
-💵 $24.89 Estimated AI Cost This Week
+💵 $15.63 Estimated AI Cost This Week
 
-🧠 34 AI Sessions, 124 AI Prompts
+🧠 30 AI Sessions, 107 AI Prompts
 
-GPT                      519 lines           █████████████████████████   100.00 % 
-GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      588 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 28.56% of written lines came from AI
-📄 Detailed Prompter — average 962 characters per prompt
+⚖️ Balanced with AI — 40.83% of written lines came from AI
+📄 Detailed Prompter — average 1,016 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 72.14% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 59.67% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -109,7 +108,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 00:27:21 UTC
+ Last Updated on 07/12/2026 00:32:36 UTC
 <!--END_SECTION:waka-->
 
 
