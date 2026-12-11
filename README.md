@@ -12,7 +12,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-2%2C449%20hrs%2021%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-401%20hrs-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-401%20hrs%2053%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.82%20million%20lines%20of%20code-blue?style=flat)
 
@@ -55,43 +55,42 @@ Sunday                   194 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    2 hrs 40 mins       ███████████░░░░░░░░░░░░░░   42.88 % 
-Go                       2 hrs 1 min         ████████░░░░░░░░░░░░░░░░░   32.47 % 
-PowerShell               45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
-Markdown                 32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
-YAML                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
+Other                    2 hrs 27 mins       ████████████░░░░░░░░░░░░░   48.58 % 
+Go                       2 hrs 1 min         ██████████░░░░░░░░░░░░░░░   39.90 % 
+PowerShell               34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🔥 Editors: 
-GoLand                   3 hrs 28 mins       ██████████████░░░░░░░░░░░   55.61 % 
-PyCharm                  2 hrs 46 mins       ███████████░░░░░░░░░░░░░░   44.39 % 
+GoLand                   3 hrs 3 mins        ███████████████░░░░░░░░░░   60.24 % 
+PyCharm                  2 hrs 1 min         ██████████░░░░░░░░░░░░░░░   39.76 % 
 
 🐱‍💻 Projects: 
-go-learning              4 hrs 40 mins       ███████████████████░░░░░░   75.02 % 
-baymax-blog              48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.94 % 
-ls                       45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
-stellar                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+go-learning              4 hrs 28 mins       ██████████████████████░░░   88.08 % 
+ls                       34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
+baymax-blog              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 31 mins (88.71%)
+⏱ AI Coding Time: 5 hrs 4 mins (100.0%)
 
-✍️ 404 lines written by AI, 663 lines written by hand (37.86% AI-written)
+✍️ 335 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 2,243,179 Input Tokens, 151,753 Output Tokens
+🔤 2,135,514 Input Tokens, 128,969 Output Tokens
 
-💵 $6.91 Estimated AI Cost This Week
+💵 $6.24 Estimated AI Cost This Week
 
-🧠 39 AI Sessions, 103 AI Prompts
+🧠 36 AI Sessions, 91 AI Prompts
 
-GPT                      404 lines           █████████████████████████   100.00 % 
+GPT                      335 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 37.86% of written lines came from AI
-📄 Detailed Prompter — average 733 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📄 Detailed Prompter — average 582 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 62.24% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -107,7 +106,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 07:50:37 UTC
+ Last Updated on 11/12/2026 09:23:03 UTC
 <!--END_SECTION:waka-->
 
 
