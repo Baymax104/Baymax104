@@ -55,42 +55,41 @@ Sunday                   194 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    2 hrs 27 mins       ████████████░░░░░░░░░░░░░   48.58 % 
-Go                       2 hrs 1 min         ██████████░░░░░░░░░░░░░░░   39.90 % 
-PowerShell               34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Other                    2 hrs 26 mins       ██████████████░░░░░░░░░░░   54.67 % 
+Go                       2 hrs 1 min         ███████████░░░░░░░░░░░░░░   45.23 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-GoLand                   3 hrs 3 mins        ███████████████░░░░░░░░░░   60.24 % 
-PyCharm                  2 hrs 1 min         ██████████░░░░░░░░░░░░░░░   39.76 % 
+GoLand                   2 hrs 27 mins       ██████████████░░░░░░░░░░░   54.94 % 
+PyCharm                  2 hrs 1 min         ███████████░░░░░░░░░░░░░░   45.06 % 
 
 🐱‍💻 Projects: 
-go-learning              4 hrs 28 mins       ██████████████████████░░░   88.08 % 
-ls                       34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
-baymax-blog              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+go-learning              4 hrs 27 mins       █████████████████████████   99.44 % 
+baymax-blog              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 4 mins (100.0%)
+⏱ AI Coding Time: 4 hrs 28 mins (100.0%)
 
-✍️ 335 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 2,135,514 Input Tokens, 128,969 Output Tokens
+🔤 2,056,651 Input Tokens, 97,918 Output Tokens
 
-💵 $6.24 Estimated AI Cost This Week
+💵 $5.42 Estimated AI Cost This Week
 
-🧠 36 AI Sessions, 91 AI Prompts
+🧠 34 AI Sessions, 85 AI Prompts
 
-GPT                      335 lines           █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 582 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📄 Detailed Prompter — average 623 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -106,7 +105,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 11/12/2026 09:23:03 UTC
+ Last Updated on 12/12/2026 09:52:21 UTC
 <!--END_SECTION:waka-->
 
 
