@@ -10,15 +10,15 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C450%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C455%20hrs%2012%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-403%20hrs%2038%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-405%20hrs%2051%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.82%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 564.7 kB Used in GitHub's Storage 
+> 📦 564.9 kB Used in GitHub's Storage 
  > 
 > 🏆 132 Contributions in the Year 2026
  > 
@@ -55,45 +55,44 @@ Sunday                   194 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               4 hrs 40 mins       ██████████████░░░░░░░░░░░   56.71 % 
-Other                    2 hrs 23 mins       ███████░░░░░░░░░░░░░░░░░░   28.91 % 
-Go                       52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
-Markdown                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
-JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
+TypeScript               14 hrs 36 mins      ██████████████████████░░░   86.68 % 
+Other                    1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
+JSON                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
+TSConfig                 10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+Markdown                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
 
 🔥 Editors: 
-Openidea                 5 hrs 25 mins       ████████████████░░░░░░░░░   65.62 % 
-PyCharm                  2 hrs 19 mins       ███████░░░░░░░░░░░░░░░░░░   28.15 % 
-GoLand                   30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.23 % 
+Openidea                 15 hrs 39 mins      ███████████████████████░░   92.91 % 
+PyCharm                  1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
 
 🐱‍💻 Projects: 
-nelvo                    5 hrs 9 mins        ████████████████░░░░░░░░░   62.52 % 
-go-learning              2 hrs 37 mins       ████████░░░░░░░░░░░░░░░░░   31.71 % 
-bh-w                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
-dc-y                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.50 % 
-bh-wo                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+nelvo                    15 hrs 24 mins      ███████████████████████░░   91.38 % 
+go-learning              58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
+bh-w                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
+dc-y                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+bh-wo                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 45 mins (57.57%)
+⏱ AI Coding Time: 6 hrs 54 mins (40.94%)
 
-✍️ 37 lines written by AI, 67 lines written by hand (35.58% AI-written)
+✍️ 327 lines written by AI, 964 lines written by hand (25.33% AI-written)
 
-🔤 1,463,414 Input Tokens, 120,048 Output Tokens
+🔤 2,740,199 Input Tokens, 587,185 Output Tokens
 
-💵 $10.27 Estimated AI Cost This Week
+💵 $76.78 Estimated AI Cost This Week
 
-🧠 26 AI Sessions, 82 AI Prompts
+🧠 24 AI Sessions, 113 AI Prompts
 
-GPT                      37 lines            █████████████████████████   100.00 % 
+GPT                      327 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 35.58% of written lines came from AI
-📄 Detailed Prompter — average 810 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 70.87% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 25.33% of written lines came from AI
+📄 Detailed Prompter — average 593 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🔍 Hands-On Reviewer — 78.33% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -109,7 +108,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 14:19:14 UTC
+ Last Updated on 16/12/2026 08:46:55 UTC
 <!--END_SECTION:waka-->
 
 
