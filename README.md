@@ -10,9 +10,9 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C455%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C465%20hrs%2027%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-405%20hrs%2051%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-409%20hrs%2038%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.82%20million%20lines%20of%20code-blue?style=flat)
 
@@ -55,44 +55,45 @@ Sunday                   194 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               14 hrs 36 mins      ██████████████████████░░░   86.68 % 
-Other                    1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
-JSON                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
-TSConfig                 10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
-Markdown                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+TypeScript               23 hrs 57 mins      ██████████████████████░░░   88.17 % 
+Other                    1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.93 % 
+PowerShell               45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
+JSON                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+Markdown                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
 
 🔥 Editors: 
-Openidea                 15 hrs 39 mins      ███████████████████████░░   92.91 % 
-PyCharm                  1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
+Openidea                 26 hrs 52 mins      █████████████████████████   98.87 % 
+PyCharm                  18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
 
 🐱‍💻 Projects: 
-nelvo                    15 hrs 24 mins      ███████████████████████░░   91.38 % 
-go-learning              58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
-bh-w                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
-dc-y                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
-bh-wo                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
+nelvo                    24 hrs 52 mins      ███████████████████████░░   91.52 % 
+wo-2                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
+wo                       32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
+dc-y                     28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
+bh-w                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 54 mins (40.94%)
+⏱ AI Coding Time: 13 hrs 13 mins (48.63%)
 
-✍️ 327 lines written by AI, 964 lines written by hand (25.33% AI-written)
+✍️ 681 lines written by AI, 1,945 lines written by hand (25.93% AI-written)
 
-🔤 2,740,199 Input Tokens, 587,185 Output Tokens
+🔤 3,850,923 Input Tokens, 867,301 Output Tokens
 
-💵 $76.78 Estimated AI Cost This Week
+💵 $109.32 Estimated AI Cost This Week
 
-🧠 24 AI Sessions, 113 AI Prompts
+🧠 33 AI Sessions, 191 AI Prompts
 
-GPT                      327 lines           █████████████████████████   100.00 % 
+GPT                      700 lines           █████████████████████████   100.00 % 
+GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 25.33% of written lines came from AI
-📄 Detailed Prompter — average 593 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 78.33% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 25.93% of written lines came from AI
+📄 Detailed Prompter — average 541 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🔍 Hands-On Reviewer — 78.12% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -108,7 +109,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 08:46:55 UTC
+ Last Updated on 17/12/2026 00:32:07 UTC
 <!--END_SECTION:waka-->
 
 
