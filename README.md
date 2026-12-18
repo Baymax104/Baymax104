@@ -10,9 +10,9 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C474%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C476%20hrs%2029%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-415%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-415%20hrs%2054%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.82%20million%20lines%20of%20code-blue?style=flat)
 
@@ -55,45 +55,45 @@ Sunday                   194 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               25 hrs 23 mins      ██████████████████████░░░   88.31 % 
-Other                    1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
-PowerShell               45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
-JSON                     22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
-Markdown                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
+TypeScript               26 hrs 19 mins      ██████████████████████░░░   88.68 % 
+Other                    1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
+PowerShell               45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
+JSON                     22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+Markdown                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
 
 🔥 Editors: 
-Openidea                 28 hrs 26 mins      █████████████████████████   98.93 % 
-PyCharm                  18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
+Openidea                 29 hrs 22 mins      █████████████████████████   98.96 % 
+PyCharm                  18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
 
 🐱‍💻 Projects: 
-nelvo                    26 hrs 26 mins      ███████████████████████░░   91.99 % 
-wo-2                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
-wo                       32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 % 
-dc-y                     28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.62 % 
-bh-w                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+nelvo                    27 hrs 22 mins      ███████████████████████░░   92.24 % 
+wo-2                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
+wo                       32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
+dc-y                     28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
+bh-w                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs (48.72%)
+⏱ AI Coding Time: 14 hrs 2 mins (47.32%)
 
-✍️ 724 lines written by AI, 2,063 lines written by hand (25.98% AI-written)
+✍️ 724 lines written by AI, 2,202 lines written by hand (24.74% AI-written)
 
-🔤 3,901,394 Input Tokens, 890,816 Output Tokens
+🔤 4,018,587 Input Tokens, 895,291 Output Tokens
 
-💵 $111.56 Estimated AI Cost This Week
+💵 $112.82 Estimated AI Cost This Week
 
-🧠 35 AI Sessions, 198 AI Prompts
+🧠 36 AI Sessions, 199 AI Prompts
 
 GPT                      743 lines           █████████████████████████   100.00 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 25.98% of written lines came from AI
-📄 Detailed Prompter — average 523 characters per prompt
+🧑‍💻 Mostly Hands-On — 24.74% of written lines came from AI
+📄 Detailed Prompter — average 521 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 78.17% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 79.16% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -109,7 +109,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 22:24:05 UTC
+ Last Updated on 18/12/2026 22:19:58 UTC
 <!--END_SECTION:waka-->
 
 
