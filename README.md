@@ -10,17 +10,17 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C476%20hrs%2029%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C477%20hrs%2025%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-415%20hrs%2054%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-415%20hrs%2056%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.82%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.83%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 564.9 kB Used in GitHub's Storage 
+> 📦 565.1 kB Used in GitHub's Storage 
  > 
-> 🏆 132 Contributions in the Year 2026
+> 🏆 152 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -31,21 +31,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                62 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
-🌆 Daytime                444 commits         ████████░░░░░░░░░░░░░░░░░   32.84 % 
-🌃 Evening                499 commits         █████████░░░░░░░░░░░░░░░░   36.91 % 
-🌙 Night                  347 commits         ██████░░░░░░░░░░░░░░░░░░░   25.67 % 
+🌞 Morning                63 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
+🌆 Daytime                451 commits         ████████░░░░░░░░░░░░░░░░░   32.87 % 
+🌃 Evening                504 commits         █████████░░░░░░░░░░░░░░░░   36.73 % 
+🌙 Night                  354 commits         ██████░░░░░░░░░░░░░░░░░░░   25.80 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   185 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
-Tuesday                  143 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
-Wednesday                264 commits         █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
-Thursday                 198 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
-Friday                   177 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.09 % 
-Saturday                 191 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.13 % 
-Sunday                   194 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
+Monday                   187 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
+Tuesday                  152 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.08 % 
+Wednesday                268 commits         █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
+Thursday                 199 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.50 % 
+Friday                   177 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
+Saturday                 194 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
+Sunday                   195 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
 ```
 
 
@@ -55,45 +55,45 @@ Sunday                   194 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               26 hrs 19 mins      ██████████████████████░░░   88.68 % 
-Other                    1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
-PowerShell               45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
-JSON                     22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
-Markdown                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
+TypeScript               32 hrs 4 mins       ██████████████████████░░░   89.71 % 
+Other                    1 hr 47 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
+PowerShell               45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
+JSON                     22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
+Markdown                 20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
 
 🔥 Editors: 
-Openidea                 29 hrs 22 mins      █████████████████████████   98.96 % 
-PyCharm                  18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
+Openidea                 35 hrs 35 mins      █████████████████████████   99.57 % 
+PyCharm                  9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 
 🐱‍💻 Projects: 
-nelvo                    27 hrs 22 mins      ███████████████████████░░   92.24 % 
-wo-2                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
-wo                       32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
-dc-y                     28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
-bh-w                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+nelvo                    33 hrs 26 mins      ███████████████████████░░   93.56 % 
+wo-2                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
+wo                       32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
+dc-y                     28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
+bh-w                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 2 mins (47.32%)
+⏱ AI Coding Time: 16 hrs 35 mins (46.43%)
 
-✍️ 724 lines written by AI, 2,202 lines written by hand (24.74% AI-written)
+✍️ 1,026 lines written by AI, 2,794 lines written by hand (26.86% AI-written)
 
-🔤 4,018,587 Input Tokens, 895,291 Output Tokens
+🔤 5,692,805 Input Tokens, 1,307,707 Output Tokens
 
-💵 $112.82 Estimated AI Cost This Week
+💵 $163.20 Estimated AI Cost This Week
 
-🧠 36 AI Sessions, 199 AI Prompts
+🧠 42 AI Sessions, 242 AI Prompts
 
-GPT                      743 lines           █████████████████████████   100.00 % 
+GPT                      1,045 lines         █████████████████████████   100.00 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 24.74% of written lines came from AI
-📄 Detailed Prompter — average 521 characters per prompt
+🧑‍💻 Mostly Hands-On — 26.86% of written lines came from AI
+📝 Concise Prompter — average 486 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 79.16% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 77.22% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -109,7 +109,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 22:19:58 UTC
+ Last Updated on 19/12/2026 21:37:07 UTC
 <!--END_SECTION:waka-->
 
 
