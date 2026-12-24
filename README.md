@@ -10,9 +10,9 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C491%20hrs%205%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C491%20hrs%2040%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-422%20hrs%2035%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-423%20hrs%2039%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.83%20million%20lines%20of%20code-blue?style=flat)
 
@@ -55,42 +55,43 @@ Sunday                   195 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               15 hrs 41 mins      ██████████████████████░░░   88.79 % 
-Other                    54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.15 % 
-Markdown                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
-JSON                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
-JavaScript               8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
+TypeScript               14 hrs 16 mins      ██████████████████████░░░   87.77 % 
+Other                    1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
+Markdown                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
+JavaScript               8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
+JSON                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
 
 🔥 Editors: 
-Openidea                 17 hrs 40 mins      █████████████████████████   100.00 % 
+Openidea                 16 hrs 15 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-nelvo                    16 hrs 59 mins      ████████████████████████░   96.15 % 
-edge                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
-dc-y                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+nelvo                    15 hrs 25 mins      ████████████████████████░   94.89 % 
+edge                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
+skydive                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.92 % 
+dc-y                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
 Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 34 mins (48.53%)
+⏱ AI Coding Time: 7 hrs 56 mins (48.85%)
 
-✍️ 1,506 lines written by AI, 1,526 lines written by hand (49.67% AI-written)
+✍️ 1,463 lines written by AI, 1,408 lines written by hand (50.96% AI-written)
 
-🔤 4,034,736 Input Tokens, 819,390 Output Tokens
+🔤 4,016,714 Input Tokens, 798,175 Output Tokens
 
-💵 $112.70 Estimated AI Cost This Week
+💵 $110.92 Estimated AI Cost This Week
 
-🧠 25 AI Sessions, 141 AI Prompts
+🧠 24 AI Sessions, 138 AI Prompts
 
-GPT                      1,523 lines         █████████████████████████   100.00 % 
+GPT                      1,480 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 49.67% of written lines came from AI
-📝 Concise Prompter — average 465 characters per prompt
+⚖️ Balanced with AI — 50.96% of written lines came from AI
+📄 Detailed Prompter — average 535 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 53.74% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 52.07% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -106,7 +107,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 23:25:46 UTC
+ Last Updated on 24/12/2026 23:11:38 UTC
 <!--END_SECTION:waka-->
 
 
