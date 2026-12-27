@@ -10,17 +10,17 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C499%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C503%20hrs%204%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-430%20hrs%207%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-432%20hrs%2017%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.83%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.84%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 565.1 kB Used in GitHub's Storage 
+> 📦 565.3 kB Used in GitHub's Storage 
  > 
-> 🏆 152 Contributions in the Year 2026
+> 🏆 167 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -31,21 +31,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                63 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
-🌆 Daytime                451 commits         ████████░░░░░░░░░░░░░░░░░   32.87 % 
-🌃 Evening                504 commits         █████████░░░░░░░░░░░░░░░░   36.73 % 
-🌙 Night                  354 commits         ██████░░░░░░░░░░░░░░░░░░░   25.80 % 
+🌞 Morning                63 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
+🌆 Daytime                462 commits         ████████░░░░░░░░░░░░░░░░░   33.31 % 
+🌃 Evening                506 commits         █████████░░░░░░░░░░░░░░░░   36.48 % 
+🌙 Night                  356 commits         ██████░░░░░░░░░░░░░░░░░░░   25.67 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   187 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
-Tuesday                  152 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.08 % 
-Wednesday                268 commits         █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
-Thursday                 199 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.50 % 
-Friday                   177 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
-Saturday                 194 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-Sunday                   195 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
+Monday                   188 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
+Tuesday                  152 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
+Wednesday                269 commits         █████░░░░░░░░░░░░░░░░░░░░   19.39 % 
+Thursday                 199 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
+Friday                   179 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
+Saturday                 199 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
+Sunday                   201 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
 ```
 
 
@@ -55,43 +55,43 @@ Sunday                   195 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               18 hrs 42 mins      ████████████████████░░░░░   79.91 % 
-Other                    3 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
-Markdown                 34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
-JavaScript               8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
-JSON                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+TypeScript               22 hrs 12 mins      █████████████████████░░░░   84.72 % 
+Other                    3 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.37 % 
+Markdown                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+JSON                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+TSConfig                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 
 🔥 Editors: 
-Openidea                 23 hrs 25 mins      █████████████████████████   100.00 % 
+Openidea                 26 hrs 13 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-nelvo                    19 hrs 36 mins      █████████████████████░░░░   83.74 % 
-skydive                  1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
-d-microsoft-store        50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
-edge                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
-d-d-dump4a09-tmp-d-dumpst19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
+nelvo                    22 hrs 28 mins      █████████████████████░░░░   85.70 % 
+skydive                  1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
+d-microsoft-store        50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
+edge                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
+d-d-dump4a09-tmp-d-dumpst19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 47 mins (58.91%)
+⏱ AI Coding Time: 15 hrs 1 min (57.29%)
 
-✍️ 1,894 lines written by AI, 1,868 lines written by hand (50.35% AI-written)
+✍️ 2,629 lines written by AI, 2,247 lines written by hand (53.92% AI-written)
 
-🔤 3,182,184 Input Tokens, 648,346 Output Tokens
+🔤 3,240,989 Input Tokens, 656,348 Output Tokens
 
-💵 $97.11 Estimated AI Cost This Week
+💵 $104.18 Estimated AI Cost This Week
 
-🧠 26 AI Sessions, 215 AI Prompts
+🧠 27 AI Sessions, 232 AI Prompts
 
-GPT                      1,916 lines         █████████████████████████   100.00 % 
+GPT                      2,656 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 50.35% of written lines came from AI
-📝 Concise Prompter — average 464 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🔍 Hands-On Reviewer — 53.46% of changed lines were hand-edited
+⚖️ Balanced with AI — 53.92% of written lines came from AI
+📝 Concise Prompter — average 493 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🔍 Hands-On Reviewer — 51.13% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -107,7 +107,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 22:18:17 UTC
+ Last Updated on 27/12/2026 22:35:27 UTC
 <!--END_SECTION:waka-->
 
 
