@@ -10,9 +10,9 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C535%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C544%20hrs%2049%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-448%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-455%20hrs%2030%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.86%20million%20lines%20of%20code-blue?style=flat)
 
@@ -20,7 +20,7 @@
 
 > 📦 565.7 kB Used in GitHub's Storage 
  > 
-> 🏆 182 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -55,44 +55,44 @@ Sunday                   201 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               48 hrs 53 mins      ██████████████████████░░░   86.24 % 
-Other                    3 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
-JSON                     1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
-Markdown                 1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
-Bash                     25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
+TypeScript               45 hrs 46 mins      ██████████████████████░░░   89.67 % 
+JSON                     1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
+Markdown                 1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
+Other                    1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
+Bash                     25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
 
 🔥 Editors: 
-Openidea                 56 hrs 32 mins      █████████████████████████   99.73 % 
-PyCharm                  9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+Openidea                 50 hrs 53 mins      █████████████████████████   99.70 % 
+PyCharm                  9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 🐱‍💻 Projects: 
-nelvo                    53 hrs 27 mins      ████████████████████████░   94.30 % 
-skydive                  1 hr 49 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
-d-microsoft-store        50 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
-d-d-dump4a09-tmp-d-dumpst19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
-PyCharm Home             9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+nelvo                    50 hrs 47 mins      █████████████████████████   99.50 % 
+PyCharm Home             9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+baymax-edge-theme        4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+https-github-com-fursonek0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+go-learning              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 31 hrs 41 mins (55.91%)
+⏱ AI Coding Time: 29 hrs 18 mins (57.42%)
 
-✍️ 6,966 lines written by AI, 3,381 lines written by hand (67.32% AI-written)
+✍️ 6,473 lines written by AI, 2,549 lines written by hand (71.75% AI-written)
 
-🔤 6,511,093 Input Tokens, 1,360,230 Output Tokens
+🔤 6,331,573 Input Tokens, 1,246,536 Output Tokens
 
-💵 $205.22 Estimated AI Cost This Week
+💵 $196.60 Estimated AI Cost This Week
 
-🧠 44 AI Sessions, 418 AI Prompts
+🧠 41 AI Sessions, 359 AI Prompts
 
-GPT                      7,059 lines         █████████████████████████   100.00 % 
+GPT                      6,566 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 67.32% of written lines came from AI
-📝 Concise Prompter — average 461 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 38.8% of changed lines were hand-edited
+🤖 AI-Driven — 71.75% of written lines came from AI
+📝 Concise Prompter — average 477 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 34.33% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -108,7 +108,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 23:51:04 UTC
+ Last Updated on 01/01/2027 23:59:31 UTC
 <!--END_SECTION:waka-->
 
 
